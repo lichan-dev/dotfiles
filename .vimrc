@@ -18,3 +18,6 @@ set scrolloff=4
 set nobackup
 set nowritebackup
 set noswapfile
+
+autocmd FileType go setlocal noexpandtab tabstop=4 shiftwidth=4
+autocmd FileType python setlocal expandtab tabstop=4 shiftwidth=4
