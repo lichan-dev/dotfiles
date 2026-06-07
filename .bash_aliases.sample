@@ -1,0 +1,4 @@
+alias ll='ls -lah'
+alias gs='git status -sb'
+alias gl='git log --oneline -n 20'
+alias gd='git diff'
