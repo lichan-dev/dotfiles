@@ -9,3 +9,9 @@
 - `.vimrc`：基本縮排與 UTF-8 / Big5 編碼偵測（看舊文件時用得到）
 - `.tmux.conf`：視窗分割與 vim 方向鍵切換
 - `.bash_aliases.sample`：常用 git 與 ls 縮寫
+
+## Ubuntu 裝機常用套件
+
+```bash
+sudo apt install -y vim tmux ripgrep jq curl git rsync
+```
